@@ -1,0 +1,15 @@
+// Tests for `laplace`, run with `laplace test` (needs CmdStan).
+//
+// Each test is a block of Stan statements. Call the package through its
+// public API, as a model would (`laplace::<function>(...)`), and check:
+//   expect_true(condition)            expect_eq(int, int)
+//   expect_near(got, expected, tol)   expect_rel_near(got, expected, rel_tol)
+// expect_near and expect_rel_near also take vectors, row vectors, matrices
+// and real arrays. Take expected values from an independent source (R,
+// SciPy, a closed form) and say which one in the test's name or a comment.
+
+test "example: replace me" {
+  // real got = laplace::<function>(...);
+  // expect_near(got, 0.0, 1e-8);
+  expect_true(1);
+}
