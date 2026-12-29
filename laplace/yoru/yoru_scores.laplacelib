@@ -1,0 +1,56 @@
+/* 
+Chess Engine Yoru Module Name : From Score to Results Likelihood 
+Yoru produces a score eta the likelihood turns it into probability of wining losing and drawing.
+
+Score Definition Example : A score of +1 pawn means White's winning chances are as good as if White were simply one average pawn up in an otherwise balanced position.
+
+Function in this module  :
+1 : vector lp_win    -> Log Probability of wining the game in every position 
+2 : vector lp_lose   -> Log Probability of losing the game in every position 
+3 : vector lp_draw   -> Log Probability of drawing the game in every position 
+4 : real wld_loglik  -> Log Likelihood of wining losing or drawing the position
+5 : vector expected_score  -> The average number of points White would get from this position (Not needed now Will be needed later for the Asa Engine) 
+*/ 
+
+//@laplace
+//@brief Log Probability of wining the game in every position i
+//@param vector eta          : Score reflecting the equivalent advantage for every position 
+//@param real<lower = 0> cut : Cut-points on the score axis 
+vector lp_win(vector eta, real cut){
+    return log_inv_logit(eta - cut);
+}
+
+//@laplace
+//@brief Log Probability of losing the game in every position i
+//@param vector eta          : Score reflecting the equivalent advantage for every position 
+//@param real<lower = 0> cut : Cut-points on the score axis 
+vector lp_lose(vector eta, real cut){
+    return log_inv_logit(-eta - cut);
+}
+
+//@laplace 
+//@brief Log Probability of drawing the gain in every position i 
+//@param vector eta          : Score reflecting the equivalent advantage for every position 
+//@param real<lower = 0> cut : Cut-points on the score axis 
+vector lp_draw(vector eta, real cut){
+    return log_inv_logit(eta + cut) + log_inv_logit(cut - eta) + log1m_exp(-2 * cut); 
+}
+
+//@laplace
+//@brief Log Likelihood: Turns Scores into Probabilities
+//@param vector eta          : Score reflecting the equivalent advantage for every position 
+//@param real<lower = 0> cut : Cut-points on the score axis 
+//@param vector win          : Winning data 
+//@param vector loss         : Losing  data 
+//@param vector draw         : Draw    data
+pub real wld_log_lik(vector eta, real cut, vector win, vector draw, vector loss){
+    return sum(win .* lp_win(eta, cut) + loss .* lp_lose(eta, cut) + draw .* lp_draw(eta, cut));
+}
+
+//@laplace
+//@brief Expected Score: The average number of points White would get from this position
+//@param vector eta          : Score reflecting the equivalent advantage for every position 
+//@param real<lower = 0> cut : Cut-points on the score axis 
+pub vector expected_score(vector eta, real cut){
+    return 0.5 * (1 + inv_logit(eta - cut) - inv_logit(-eta - cut));
+}
