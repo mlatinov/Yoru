@@ -1,0 +1,19 @@
+# Cases for `laplace test`: each calls a function of the package with `args`
+# and compares its value with `expected`, which must come from an independent
+# implementation (Stan, SciPy, a derivation by hand). Where the value is
+# finite, the gradient is checked against finite differences too.
+#
+# The values below are the skeleton's, from scipy.stats: replace them with
+# your model's.
+
+[[case]]
+name = "likelihood: matches scipy"
+function = "likelihood"
+expected = -9.846295661248341
+args = { y = [0.5, -1.2, 2.0], mu = 0.3, sigma = 1.5 }
+
+[[case]]
+name = "likelihood: a negative scale is outside the support"
+function = "likelihood"
+expected = -inf
+args = { y = [0.5], mu = 0.0, sigma = -1.0 }

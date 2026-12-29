@@ -1,0 +1,8 @@
+name = "yoru_lapis"
+version = "0.1.0"
+description = ""
+authors = ["mlatinov"]
+repository = "https://github.com/mlatinov/Yoru"
+kind = "models"
+# Model packages need a compiler that knows them (older ones refuse it).
+laplace = ">=0.7"
