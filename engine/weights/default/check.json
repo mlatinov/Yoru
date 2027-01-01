@@ -1,0 +1,402 @@
+[
+{
+"fen": "r4rk1/4pp1p/2ppb1p1/p7/3QP3/q1N2P2/P1P3PP/1R3R1K w - - 4 19",
+"eta": -0.3446707413227237
+},
+{
+"fen": "1rbqr1k1/1pp1npbp/p2p1np1/3Pp3/2P1P3/2N1BP2/PP1QN1PP/1K1R1B1R w - - 2 12",
+"eta": -0.027423846516947275
+},
+{
+"fen": "1r3rk1/6b1/p2p2p1/1p3p1p/1P1pP2P/P5NP/5P2/R3R1K1 w - - 0 24",
+"eta": -0.8107443440313002
+},
+{
+"fen": "rn1qk2r/pp3ppp/2p2b2/3p3b/3P2P1/2N1PN1P/PP3P2/R2QKB1R b KQkq - 0 10",
+"eta": -0.1580808614295264
+},
+{
+"fen": "8/p3r1p1/1kp2pBp/1p6/7P/8/P4PP1/3R2K1 b - - 3 26",
+"eta": 0.7113666364069876
+},
+{
+"fen": "rnbq1rk1/5ppp/p3pn2/1pb5/5B2/2N1PN2/PPQ1BPPP/R4RK1 b - - 1 12",
+"eta": 0.2723248206987813
+},
+{
+"fen": "3rk2r/1b1p1p2/p1n1p1p1/1pq5/4P3/P2B1PQP/1PP1N1P1/3R1R1K b k - 0 20",
+"eta": 0.5458567679876728
+},
+{
+"fen": "r4rk1/p4ppp/2p1b3/4Q3/7q/2B4P/PPP3P1/R4BKR b - - 2 15",
+"eta": 1.1812830965773786
+},
+{
+"fen": "r1b1r1k1/p1b1q1p1/1p3p2/2pP1p1Q/2P2NpP/4B1P1/PP3P2/3RR1K1 w - - 2 26",
+"eta": 0.16699942161289785
+},
+{
+"fen": "r2r2k1/3q2p1/ppbp4/4n3/P2Q4/BP6/4B1PP/2R2R1K b - - 1 26",
+"eta": 0.017341835698086158
+},
+{
+"fen": "r3r1k1/ppb2ppp/q7/5b2/P1NPpP2/1P2Q1P1/5BBP/R5K1 b - - 0 23",
+"eta": -0.5529755449567969
+},
+{
+"fen": "r3kb1r/ppp3pp/2nq1n2/1B1p1b2/3PpB2/8/PPP1NPPP/RN1QK2R b KQkq - 3 9",
+"eta": -0.22777828473054312
+},
+{
+"fen": "1rb2rk1/bp1nqppp/p7/8/4N3/PQ2P1P1/1P1P1PBP/R1B2RK1 b - - 0 16",
+"eta": 0.6958040225539113
+},
+{
+"fen": "rn1q1rk1/ppp2ppp/3b1n2/7b/2BP4/5N1P/PP1N1PP1/R1BQ1RK1 b - - 2 10",
+"eta": 0.11353023733596893
+},
+{
+"fen": "r2qr1k1/ppp2p2/7p/3nP1p1/1b6/2NP1PBP/PPPQ4/2KR3R w - - 1 19",
+"eta": 0.3507529619535051
+},
+{
+"fen": "1k1r3r/pp1nb3/2q2p2/1B3p1p/3P2p1/P1N1P1PP/1P3KP1/2RQ3R b - - 1 19",
+"eta": 0.07922407846085958
+},
+{
+"fen": "8/5p2/p2p2p1/1p1bk3/8/1P2K1PN/P7/8 w - - 3 52",
+"eta": -1.6622562778995287
+},
+{
+"fen": "r2q1rk1/pbpnbppp/1p2pn2/8/2PPN3/1P1B1N2/P4PPP/R1BQ1RK1 w - - 1 10",
+"eta": 0.25205952001183013
+},
+{
+"fen": "r2qk2r/ppp1bppp/2n1pnb1/8/2BPP3/P1N1BP2/1P4PP/R2QK1NR w KQkq - 1 9",
+"eta": -0.007574481742783119
+},
+{
+"fen": "2rq2k1/1b1n1p2/p2p2pb/Pp1Pp2p/1P2Pn1P/1QR2NN1/3B1PP1/5BK1 b - - 3 35",
+"eta": -0.17046543225584954
+},
+{
+"fen": "r2q1rk1/4bppp/p1n1pn2/1p1p4/3P2b1/P1PB1N2/1P3PPP/R1BQRNK1 w - - 0 12",
+"eta": -0.055596744378833364
+},
+{
+"fen": "3k4/4R3/5K2/7p/6bP/5p2/8/8 w - - 6 81",
+"eta": 0.687951239954113
+},
+{
+"fen": "r4rk1/4ppbp/bq1p2p1/2nPn3/2pNP3/1PN1B1P1/P1Q2PBP/R3R1K1 b - - 0 17",
+"eta": -0.06675064837608934
+},
+{
+"fen": "3rr1k1/p1q2p2/1p2pp2/1Pp3p1/2P5/P1Q3P1/5PKP/R2R4 b - - 1 23",
+"eta": -0.5351652894785777
+},
+{
+"fen": "8/4Pk2/p1p3pP/P1B2bK1/1P6/5p2/5P2/8 b - - 0 55",
+"eta": 1.234924927372298
+},
+{
+"fen": "6k1/pp4p1/8/3n2B1/4R2P/2P4K/PP3bP1/5r2 b - - 10 36",
+"eta": -0.7910501876945254
+},
+{
+"fen": "1r3rk1/1bp1qppp/3p4/p2P4/1p2P1N1/P2P3P/1PP3P1/R2Q1RK1 w - - 1 18",
+"eta": 0.1087336857572861
+},
+{
+"fen": "1r1qr1k1/p1p1pp1p/1p1p2p1/3Q4/2P2P2/1P2PN2/P3B1PP/R5K1 w - - 2 17",
+"eta": 0.5456162722261939
+},
+{
+"fen": "1r6/2p5/b2rpk2/pp1pNp1p/P2P3P/2P1P1P1/5PK1/R1R5 w - - 0 25",
+"eta": 0.1867692361902671
+},
+{
+"fen": "2rq1rk1/pp2bppp/4p3/n7/3PQBP1/PPP2N1P/5P2/R3K2R w KQ - 1 17",
+"eta": 0.2117771621878406
+},
+{
+"fen": "3R1nk1/5p2/p5pp/2pRp3/1p2P1q1/1P1B4/P1P3PP/6K1 b - - 3 29",
+"eta": 0.14476272304580703
+},
+{
+"fen": "r2qk2r/4bppp/p1n1pn2/1p1p2B1/B7/2NP1Q1P/PPP2PP1/2KR3R w kq - 0 12",
+"eta": 0.4194231048599003
+},
+{
+"fen": "r1bq1r1k/1ppp2bp/1pn1p1p1/4P1N1/2BP4/2N5/PP4PP/R1BQ1RK1 b - - 1 13",
+"eta": 1.1563923581564992
+},
+{
+"fen": "r3kb1r/pp2q1p1/2n1p2p/2pnP3/4N3/1Q3N2/PP3PPP/R1B2RK1 b kq - 4 13",
+"eta": 0.48371547280118876
+},
+{
+"fen": "1r3r1k/ppqb2pp/3b4/3N1p2/3P4/2P2Q1P/P4PP1/1RB1R1K1 b - - 4 20",
+"eta": 0.4330702737824944
+},
+{
+"fen": "2k5/2p5/pp1p1p1p/3P1PpP/1P1K2P1/P7/2P5/8 b - - 0 36",
+"eta": 0.37192238252023124
+},
+{
+"fen": "8/2n1k3/3Rp2p/P4p2/5Pp1/6P1/r5P1/4R1K1 w - - 5 49",
+"eta": 1.2475920571869963
+},
+{
+"fen": "r5k1/p4pbp/1pN1r1p1/2p1p3/P1N5/3P3P/1P2nPP1/R4R1K w - - 2 18",
+"eta": -0.368380428060808
+},
+{
+"fen": "r2qk2r/p3bppp/2p1pn2/2pp4/4bP1N/1P2P3/PBPP2PP/RN1Q1RK1 w kq - 2 10",
+"eta": -0.40289992664065527
+},
+{
+"fen": "8/5ppk/7p/Qp6/2p1P3/2P2PKP/P2q2P1/8 b - - 5 40",
+"eta": 0.43753025323661265
+},
+{
+"fen": "rn2kb1r/5p1p/1qppbp2/p3p3/2P1P3/3P1N1P/PB3PP1/R2QKB1R w KQkq - 2 13",
+"eta": 0.36859925249410047
+},
+{
+"fen": "r1bq1rk1/p6p/3p2p1/2p2n2/2P2p2/P1PB1N2/2Q2PPP/1R3RK1 w - - 0 18",
+"eta": -0.013045176156702792
+},
+{
+"fen": "r1b2r1k/pp3pp1/4p3/3pPn2/8/2qB4/PB2QPPP/R4K1R b - - 3 16",
+"eta": -0.6303917815853272
+},
+{
+"fen": "r4rk1/2qbbppp/p2ppn2/1pp5/Pn2PP2/1PNP1N2/1BPQB1PP/R4RK1 b - - 1 13",
+"eta": -0.030802247925237197
+},
+{
+"fen": "r2k1r2/1p4bp/p1n2np1/2p1p3/6b1/PBN2P2/1PP3PP/RNB2RK1 b - - 0 14",
+"eta": -0.027673489190066368
+},
+{
+"fen": "r2qr1k1/pp2bppp/2p1pn2/8/4N3/1P1P1Q2/PBP2PPP/R3R1K1 b - - 2 14",
+"eta": 0.30310321822286734
+},
+{
+"fen": "r3k1r1/1ppq1pp1/2np1n2/p3p2b/P1B1P2p/1QPPRN1P/1P3PP1/R4NK1 b q - 2 14",
+"eta": -0.037545758329425735
+},
+{
+"fen": "r4rk1/ppqn1pbp/2pnp1p1/8/2PP4/1P3NP1/PBQN1PKP/R3R3 w - - 0 16",
+"eta": -0.24566353300834964
+},
+{
+"fen": "5R2/8/8/6p1/r7/4k1K1/8/8 b - - 9 80",
+"eta": -0.825634283847108
+},
+{
+"fen": "r2qr1k1/pp2bpp1/2n1pn1p/3p3b/3P4/2N2NBP/PPPQBPP1/R3R1K1 b - - 3 14",
+"eta": -0.10547493116780679
+},
+{
+"fen": "5rk1/p1q1brpp/2ppnn2/3P4/2P5/P1N3P1/5PB1/BR1Q1RK1 b - - 0 21",
+"eta": 0.16111479239641915
+},
+{
+"fen": "2rq1k2/pp1b1p1p/2n1pnr1/8/2PPp3/P7/1B1QNPPP/1K1R1B1R b - - 4 15",
+"eta": 0.5977862555120874
+},
+{
+"fen": "r1bqk2r/pp2bppp/2n1p3/2ppP3/3P2Pn/P1P2N2/1P1N1P1P/R1BQKB1R w KQkq - 1 9",
+"eta": -0.20832697925996393
+},
+{
+"fen": "r2r2k1/pp1nppbp/5np1/8/1P1P1N1q/P1N2P2/2P3PP/R1BQ1RK1 w - - 3 15",
+"eta": 0.16388366993861486
+},
+{
+"fen": "4r1k1/5pp1/p2p1n1p/2pP4/3qPP2/2N4P/P1Q3K1/4R3 w - - 1 30",
+"eta": -0.5734946516195637
+},
+{
+"fen": "6k1/8/4bbpp/p1P2p2/3Pp2P/P1K3P1/3RBP2/1r6 w - - 1 34",
+"eta": -1.3863472535007253
+},
+{
+"fen": "r1bqk2r/pp2b1pp/2n2n2/2p2p2/2Pp4/3P1NP1/PP3PBP/RNBQR1K1 w kq - 2 10",
+"eta": 0.10868986753605935
+},
+{
+"fen": "r4k1r/Npq1nppp/3bb3/1B1p4/3P4/6P1/PP2QP1P/RN3RK1 w - - 1 16",
+"eta": 0.4647604979160813
+},
+{
+"fen": "r4rk1/p1qbbppp/Q3pn2/n2p4/8/2NP1NP1/PP2PPBP/R1B2RK1 w - - 3 12",
+"eta": 0.1803665530696284
+},
+{
+"fen": "2k3r1/p7/1p2pp2/P1p2b2/5P1p/2RP3P/1PP2KB1/8 w - - 0 27",
+"eta": 0.29017034503546063
+},
+{
+"fen": "r2q1rk1/pb1nbppp/1p2p1n1/3pP3/1P3P2/2PB1NP1/P3Q1KP/RNB2R2 w - - 1 15",
+"eta": -0.38655015230716305
+},
+{
+"fen": "3r2k1/2p3p1/p3pn1p/4p3/1n2P3/2N1PN1P/1PP2KP1/2R5 b - - 1 19",
+"eta": -0.02863822233267367
+},
+{
+"fen": "r4rk1/ppqbbppp/3p1n2/2pPp3/4P3/2NB1N1P/P1PB1PP1/R2Q1RK1 w - - 2 13",
+"eta": 0.9052474236277813
+},
+{
+"fen": "4r1k1/1p3pp1/pb1p3p/2pB4/P2p1P2/8/1PP2BPP/R5K1 b - - 1 27",
+"eta": 0.4496824087091161
+},
+{
+"fen": "2r4r/p3nkpp/1p1Rbp2/4p3/8/1P2B1P1/P1P1PPBP/2K4R w - - 1 16",
+"eta": 0.8695304392630845
+},
+{
+"fen": "2k2r2/p1p1q1pp/b1pb3n/3pp3/8/1P1PP3/PBPN2PP/R2QN1K1 b - - 1 14",
+"eta": -0.6324485356536479
+},
+{
+"fen": "rn3rk1/pp1qppbp/2p2np1/3p1b2/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 w - - 3 9",
+"eta": 0.042536624720137334
+},
+{
+"fen": "4q1k1/1r3pp1/4pn1p/p2pN3/Pr1P4/4P3/2Q2PPP/R1R3K1 w - - 8 25",
+"eta": 0.09855182699262442
+},
+{
+"fen": "8/pp1b1pp1/4k2p/4p3/2P5/1P2KN2/P4PPP/8 b - - 3 22",
+"eta": -0.041282712970182926
+},
+{
+"fen": "8/2b5/5R2/2Pk1p1p/4p1pP/4B1P1/1r3P2/3K4 b - - 12 54",
+"eta": -0.19176953633874436
+},
+{
+"fen": "1r2r1k1/p1p2pp1/2pq1n1p/3p4/3P2b1/N1PB1P2/PP1Q2PP/R4RK1 b - - 0 14",
+"eta": -0.27778646858336864
+},
+{
+"fen": "r4rk1/1pp3pp/1qnpb3/p5N1/P4PP1/7P/1PPQ4/2KR1B1R b - - 2 19",
+"eta": -0.048653164144459325
+},
+{
+"fen": "r6k/1p2b1pb/p3B3/2p4Q/P5N1/2P3qP/1P4P1/3R2K1 w - - 1 27",
+"eta": 0.8004530311638853
+},
+{
+"fen": "r2qk1nr/pp3ppp/2n5/1Bb1P2b/3p4/5N1P/PPP2PP1/RNBQR1K1 b kq - 2 10",
+"eta": 0.434858886006583
+},
+{
+"fen": "1r3rk1/5ppp/3R1n2/p1B2P2/6P1/1Pp2P2/P1P4P/1K5R w - - 0 22",
+"eta": 1.2091967159895332
+},
+{
+"fen": "r1b1r1k1/ppq2pbp/2n3p1/4p3/4N3/2PB1N1P/PP3PP1/R2Q1RK1 w - - 2 15",
+"eta": -0.04702489305699575
+},
+{
+"fen": "r1brn1k1/2q1bppp/p1npp3/1p4P1/3NP3/PBN1B3/1PP1QP1P/2KR3R w - - 1 14",
+"eta": 0.47243432160139753
+},
+{
+"fen": "r3r1k1/ppq2ppp/4b3/2b5/8/2N1BQ1P/PP3PP1/R3R2K w - - 9 20",
+"eta": -0.17065075669661411
+},
+{
+"fen": "r4rk1/1p2qpp1/1np1p2p/3bN3/p2P4/P3P3/1PQ1BPPP/2R2RK1 w - - 0 20",
+"eta": 0.06665150456038628
+},
+{
+"fen": "6k1/5pp1/1np1p1p1/rp1p4/2nP4/P1PNP2P/R4PP1/R5K1 b - - 5 23",
+"eta": 0.46590690246202937
+},
+{
+"fen": "r2qr1k1/p1pp1pb1/b1p2npp/8/2P5/2N1B1P1/PP2PPBP/R2Q1RK1 w - - 2 12",
+"eta": -0.06816160568046123
+},
+{
+"fen": "r2qk1nr/pb2pp1p/1p1p2p1/2pPn1N1/4P3/2NB4/PPP2PPP/1R1Q1RK1 w kq - 1 11",
+"eta": 0.5347608896103166
+},
+{
+"fen": "1r3rk1/p4ppp/b1qp1b2/2pQ4/8/2P1BN2/PP3PPP/2KR3R b - - 4 17",
+"eta": -0.1826708753586789
+},
+{
+"fen": "rn1q1rk1/pp3ppp/3bbn2/2pp4/4p3/PPN1P1P1/1BPP1PQP/R3KBNR w KQ - 0 9",
+"eta": -0.645199509097705
+},
+{
+"fen": "1rb2rk1/2Np1pbp/p1nNp1p1/1p4q1/4P3/1Q3B2/PP3PPP/3R1RK1 b - - 3 17",
+"eta": 0.20494006825444677
+},
+{
+"fen": "r2q1rk1/ppp2ppp/3b1nn1/4p3/2N1P3/2P2B2/PPQ2PPP/R1BR2K1 b - - 2 12",
+"eta": 0.11809309395659232
+},
+{
+"fen": "2r4r/pRB2kp1/2p1pn2/2P2p2/P2Pp3/4P2P/6P1/4R1K1 b - - 6 33",
+"eta": 0.5061065101325141
+},
+{
+"fen": "6k1/5pp1/Q5b1/1p1P3p/4p2P/4P1B1/5PPK/1q6 b - - 0 30",
+"eta": -0.2749859939163395
+},
+{
+"fen": "1rq1r3/1p2pp1k/3p2p1/Q2Nb2p/2P3bP/3P2P1/4PPBK/1R2R3 b - - 2 24",
+"eta": 0.16827280857442573
+},
+{
+"fen": "r5k1/2q2pp1/pp2p2p/5n1r/6R1/P1PQ1P2/1P3KP1/1B1R4 w - - 6 38",
+"eta": -0.434598931568644
+},
+{
+"fen": "8/8/1ppb4/3p1kBp/pP1P3P/P2K4/8/8 b - - 1 59",
+"eta": -1.0804442139117971
+},
+{
+"fen": "3r1kr1/p6p/5b2/5p2/4n3/1P1pR1P1/P2P1PKP/R1B5 w - - 1 27",
+"eta": -0.9788811208480898
+},
+{
+"fen": "6k1/pp6/b1pB1pn1/3p2p1/1P1P4/2N5/P5PP/4K3 w - - 1 31",
+"eta": -0.764785203515582
+},
+{
+"fen": "r2q1rk1/ppp4p/1n3pp1/3Pnb2/5N2/1PN5/P2QBPPP/R3K2R b KQ - 0 15",
+"eta": -0.06979481836394
+},
+{
+"fen": "r3k3/1pqn1pp1/2p1pnp1/2P3Br/1b1PN2P/pP3P2/P1Q3P1/2KR1B1R w q - 1 19",
+"eta": 0.17099931040641786
+},
+{
+"fen": "r1bq1rk1/p1pnbppp/1p2pn2/8/2BP4/1PN1PN2/P4PPP/R1BQ1RK1 w - - 0 9",
+"eta": 0.23113046253555936
+},
+{
+"fen": "rr6/1R4pp/5pk1/2R1p3/1p6/5PN1/5P1P/6K1 w - - 2 33",
+"eta": 0.8894043474715922
+},
+{
+"fen": "8/6kp/4r1p1/1P1N4/2pKnP2/8/6PP/3R4 b - - 2 35",
+"eta": 0.7902505381922748
+},
+{
+"fen": "r5k1/P4pp1/4p2p/8/QPq5/P5P1/5P1P/3R2K1 b - - 1 30",
+"eta": 1.1239691103267933
+},
+{
+"fen": "r1bq1r1k/1p1nn1bp/p2p1p2/2pPpPp1/P1P1P3/2NB1NQ1/1P4PP/R1B2RK1 b - - 3 13",
+"eta": 0.3838343821290986
+}
+]
