@@ -33,11 +33,13 @@ functions{
         // Zero the illegal squares
         matrix[64, 6] Z_valid = legal_squares_transform(Z);
         
-        // Mean of each column over legal squares
-        real mean_valid = mean(Z_valid[9:56, :]);
-        
-        // Subtract it on legal squares only
-        Z_valid[9:56, :] = Z_valid[9:56, :] - mean_valid; 
+        // Mean of each column over legal squares (48 for pawns, 64 for the rest)
+        // and subtract it on legal squares only
+        Z_valid[9:56, 1] = Z_valid[9:56, 1] - mean(Z_valid[9:56, 1]);
+        for (k in 2:6) {
+            Z_valid[:, k] = Z_valid[:, k] - mean(Z_valid[:, k]);
+        }
+
         return Z_valid;
     }
     

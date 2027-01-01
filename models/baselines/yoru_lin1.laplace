@@ -71,7 +71,7 @@ model{
     u_eg ~ normal(0, 0.3);
 
     // Game phase agnostic priors 
-    tau   ~ normal(0, 3);
+    tau   ~ normal(0, 0.3);
     gamma ~ normal(1.5, 1);
     cut   ~ normal(0.5, 0.5); 
 

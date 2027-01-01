@@ -41,7 +41,7 @@ functions{
             normal_lpdf(rho_eg   | m_eg, sd) + 
             std_normal_lpdf(to_vector(Z_eg))           + 
             normal_lpdf(u_eg  | 0, 0.3)      +
-            normal_lpdf(tau   | 0, 3)        +
+            normal_lpdf(tau   | 0, 0.3)      +
             normal_lpdf(gamma | 1.5, 1)      +
             normal_lpdf(cut   | 0.5, 0.5);  
     }

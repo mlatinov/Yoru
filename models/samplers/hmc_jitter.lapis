@@ -11,7 +11,7 @@ kernel yoru_hmc_jitter : jax{
     step{
         int n = discrete_range_rng(1, 2 * steps - 1);
         vector[dim] p = std_normal_rng(dim) ./ sqrt(m);
-        (vector[dim] q_new, vector[dim] p_new, real eps_new, vector[dim] m_new) = leapfrog(q, p, eps, steps, m);
+        (vector[dim] q_new, vector[dim] p_new, real eps_new, vector[dim] m_new) = leapfrog(q, p, eps, n, m);
         propose(q_new, 0.5 * dot_product(p, m .* p) - 0.5 * dot_product(p_new, m .* p_new));
     }
 }
