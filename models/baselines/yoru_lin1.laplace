@@ -1,0 +1,84 @@
+// Imports 
+library{
+    import yoru;
+}
+// Input data 
+data{
+    // Board/ Game information data 
+    int<lower = 1> N;                     // Number of positions 
+    matrix[N, 384] A;                     // White piece positions 
+    matrix[N, 384] B;                     // Black piece positions 
+    vector<lower = 0, upper  = 1>[N] phi; // Game phase phi = 1 early game phi around 0 end game 
+    vector<lower = -1, upper = 1>[N] stm; // Side to move : +1 White move , -1 Black move
+    vector[N] elo;                        // (White elo - Black elo) / 400
+
+    // Game Results
+    vector<lower = 0, upper = 1>[N] win;
+    vector<lower = 0, upper = 1>[N] loss;
+    vector<lower = 0, upper = 1>[N] draw; 
+}
+// Data Transformations 
+transformed data{
+    matrix[N, 384] X = A - B; // Cancel equal pieces on equal squares
+}
+// Yoru Engine Parameters 
+parameters{
+
+    // Middle Game Parameters 
+    real<lower = 0>      kappa_mg; // Pawn value in logits.
+    vector<lower = 0>[4] rho_mg;   // Knight bishop rook and queen in pawns
+    vector<lower = 0>[6] u_mg;     // Squares importance for each piece type
+    matrix[64, 6]        Z_mg;     // Raw deviations 
+
+    // End Game Parameters
+    real<lower = 0>      kappa_eg; // Pawn value in logits.
+    vector<lower = 0>[4] rho_eg;   // Knight bishop rook and queen in pawns
+    vector<lower = 0>[6] u_eg;     // Squares importance for each piece type
+    matrix[64, 6]        Z_eg;     // Raw deviations  
+
+    // Additional Parameters agnostics to the game phase 
+    real<lower = 0> tau;   // Tempo effect 
+    real<lower = 0> gamma; // Elo difference effect 
+    real<lower = 0> cut;   // Width of the draw zone
+}
+// Parameters Transformations 
+transformed parameters{
+
+    // Calculate the piece values relative to the logits of a pawn
+    vector[6] values_mg = yoru::piece_values(kappa_mg, rho_mg);
+    vector[6] values_eg = yoru::piece_values(kappa_eg, rho_eg);
+
+    // Calculates piece k worth when it stands on square s
+    vector[384] beta_mg = yoru::pst_weights(values_mg, u_mg, Z_mg);
+    vector[384] beta_eg = yoru::pst_weights(values_eg, u_eg, Z_eg);
+
+    // Lin Yoru Predictor 
+    vector[N] eta_base = yoru::yoru_core_lin_1(phi, X * beta_mg, X * beta_eg) + tau * stm + gamma * elo;
+}
+// Model Likelihood and Priors 
+model{
+
+    // Priors Middle game 
+    kappa_mg ~ normal(0.7, 0.4);
+    rho_mg ~ normal([3, 3.2, 5, 9]', [0.5, 0.5, 0.75, 1.5]');  
+    to_vector(Z_mg) ~ normal(0, 1);
+    u_mg ~ normal(0, 0.3);
+
+    // Priors End game 
+    kappa_eg ~ normal(0.9, 0.40);
+    rho_eg ~ normal([2.7, 3, 5, 9]', [0.5, 0.5, 0.75, 1.5]');  
+    to_vector(Z_eg) ~ normal(0, 1);
+    u_eg ~ normal(0, 0.3);
+
+    // Game phase agnostic priors 
+    tau   ~ normal(0, 3);
+    gamma ~ normal(1.5, 1);
+    cut   ~ normal(0.5, 0.5); 
+
+    // Model Likelihood 
+    target += yoru::wld_log_lik(eta_base, cut, win, draw, loss);
+}
+// Additional Calculation check 
+generated quantities{
+    vector[N] E_score = yoru::expected_score(eta_base, cut);
+}
