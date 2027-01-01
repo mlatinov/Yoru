@@ -1,0 +1,47 @@
+sampler yoru_acc_lin  {
+    // Library import 
+    library{
+        import yoru_lapis;
+    }
+    // Target Specification 
+    target {
+        // Model Specification 
+        data{
+            // Board/ Game information data 
+            int<lower = 1> N;                     // Number of positions 
+            batch(500) {
+                matrix[N, 384] A; matrix[N, 384] B; 
+                vector<lower = 0, upper  = 1>[N] phi; 
+                vector<lower = -1, upper = 1>[N] stm; 
+                vector[N] elo;
+                vector<lower = 0, upper = 1>[N] win;
+                vector<lower = 0, upper = 1>[N] loss;
+                vector<lower = 0, upper = 1>[N] draw;             
+            }
+        }
+        parameters {
+            // Middle Game Parameters 
+            real<lower = 0>      kappa_mg; // Pawn value in logits.
+            vector<lower = 0>[4] rho_mg;   // Knight bishop rook and queen in pawns
+            vector<lower = 0>[6] u_mg;     // Squares importance for each piece type
+            matrix[64, 6]        Z_mg;     // Raw deviations 
+            
+            // End Game Parameters
+            real<lower = 0>      kappa_eg; // Pawn value in logits.
+            vector<lower = 0>[4] rho_eg;   // Knight bishop rook and queen in pawns
+            vector<lower = 0>[6] u_eg;     // Squares importance for each piece type
+            matrix[64, 6]        Z_eg;     // Raw deviations  
+            
+            // Additional Parameters agnostics to the game phase 
+            real<lower = 0> tau;   // Tempo effect 
+            real<lower = 0> gamma; // Elo difference effect 
+            real<lower = 0> cut;   // Width of the draw zone
+        }
+        // Log Likelihood & Log prior 
+        log_prior      = yoru_lapis::yoru_lapis_lin_prior(kappa_mg, rho_mg, Z_mg, u_mg, kappa_eg, rho_eg, Z_eg,  u_eg,  tau,  gamma, cut);
+        log_likelihood = yoru_lapis::yoru_lapis_lin_lik(kappa_mg, kappa_eg, rho_mg, rho_eg, u_mg, u_eg, Z_mg, Z_eg, phi, A, B, tau, stm, gamma, elo, cut, win, draw, loss);
+    }
+    kernel{
+        rest : adapt(../samplers/hmc_jitter.lapis);
+    }
+}
