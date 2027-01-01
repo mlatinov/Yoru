@@ -1,0 +1,12 @@
+[package]
+name = "yoru-uci"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "yoru"
+path = "src/main.rs"
+
+[dependencies]
+yoru-core = { path = "../yoru-core" }

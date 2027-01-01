@@ -1,0 +1,9 @@
+[package]
+name = "yoru-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cozy-chess = "0.3.4"
+serde_json = "1"

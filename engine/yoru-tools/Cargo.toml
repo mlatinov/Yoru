@@ -1,0 +1,9 @@
+[package]
+name = "yoru-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+yoru-core = { path = "../yoru-core" }
+serde_json = "1"

@@ -1,0 +1,8 @@
+/data/raw/
+/data/arrays/
+/fits/
+/.venv/
+target/
+__pycache__/
+/models/build/
+/tools/
