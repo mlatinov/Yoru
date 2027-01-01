@@ -1,0 +1,19 @@
+root = [
+    "yoru",
+    "yoru_lapis",
+]
+
+[[package]]
+name = "yoru"
+version = "0.1.0"
+checksum = "sha256:23daaaedb31dcd98990938a363c40f8d2e86ef56411cc2980b2a7e2fa3982c1e"
+source = "path+../laplace"
+dependencies = []
+
+[[package]]
+name = "yoru_lapis"
+version = "0.1.0"
+checksum = "sha256:fe272419bca40ebb472850ad03fbed831fd4d5692cb7143728e0bec9310aeac6"
+source = "path+../lapis/yoru_lapis"
+dependencies = []
+kind = "models"

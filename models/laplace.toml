@@ -1,0 +1,3 @@
+[dependencies]
+yoru = { path = "../laplace" }
+yoru_lapis = { path = "../lapis/yoru_lapis" }
