@@ -1,0 +1,48 @@
+functions{
+    // Module to Combine and Run Scores and PVS into one Likelihood function for Yoru Lapis models 
+    pub real yoru_lapis_lin_lik(
+        real kappa_mg, real kappa_eg, vector rho_mg, vector rho_eg, vector u_mg, vector u_eg,
+        matrix Z_mg, matrix Z_eg, vector phi, matrix A, matrix B, real tau, vector stm, real gamma, vector elo,
+        real cut, vector win, vector draw, vector loss
+        ){
+        
+        // Cancel equal pieces on equal squares
+        matrix[rows(A), 384] X = A - B;
+
+        // Calculate the piece values relative to the logits of a pawn
+        vector[6] values_mg = piece_values(kappa_mg, rho_mg);
+        vector[6] values_eg = piece_values(kappa_eg, rho_eg);
+            
+        // Calculates piece k worth when it stands on square s
+        vector[384] beta_mg = pst_weights(values_mg, u_mg, Z_mg);
+        vector[384] beta_eg = pst_weights(values_eg, u_eg, Z_eg);
+            
+        // Lin Yoru Predictor 
+        vector[rows(A)] eta_base = yoru_core_lin_1(phi, X * beta_mg, X * beta_eg) + tau * stm + gamma * elo;
+
+        return wld_log_lik(eta_base, cut, win, draw, loss);
+    }
+
+    // Log prior for the linear Yoru model 
+    pub real yoru_lapis_lin_prior(real kappa_mg, vector rho_mg, matrix Z_mg, vector u_mg, real kappa_eg, vector rho_eg, matrix Z_eg, vector u_eg, real tau, real gamma, real cut){
+        vector[4] m_eg = zeros_vector(4);
+        vector[4] m_mg = zeros_vector(4);
+        vector[4] sd   = zeros_vector(4);
+        m_mg[1] = 3; m_mg[2] = 3.2; m_mg[3] = 5; m_mg[4] = 9;
+        m_eg[1] = 2.7; m_eg[2] = 3; m_eg[3] = 5; m_eg[4] = 9;
+        sd[1] = 0.5; sd[2] = 0.5; sd[3] = 0.75; sd[4] = 1.5;
+
+        return 
+            normal_lpdf(kappa_mg | 0.7, 0.4) + 
+            normal_lpdf(rho_mg   | m_mg, sd) +
+            std_normal_lpdf(to_vector(Z_mg))           + 
+            normal_lpdf(u_mg     | 0, 0.3)   +
+            normal_lpdf(kappa_eg | 0.9, 0.4) +
+            normal_lpdf(rho_eg   | m_eg, sd) + 
+            std_normal_lpdf(to_vector(Z_eg))           + 
+            normal_lpdf(u_eg  | 0, 0.3)      +
+            normal_lpdf(tau   | 0, 3)        +
+            normal_lpdf(gamma | 1.5, 1)      +
+            normal_lpdf(cut   | 0.5, 0.5);  
+    }
+}
