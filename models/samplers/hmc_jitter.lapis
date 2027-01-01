@@ -1,0 +1,17 @@
+//@laplace
+//@brief Hamiltonian Monte Carlo with added jitter 
+kernel yoru_hmc_jitter : jax{
+    // Tuning Parameters 
+    tuning{
+        real<lower = 0> eps = 1 @adapt(step_size, target_accept = 0.8); // Step size 
+        int<lower = 1> steps = 32;
+        vector<lower = 0>[dim] m = rep_vector(1, dim) @adapt(metric);
+    }
+    // Transitions kernel spec 
+    step{
+        int n = discrete_range_rng(1, 2 * steps - 1);
+        vector[dim] p = std_normal_rng(dim) ./ sqrt(m);
+        (vector[dim] q_new, vector[dim] p_new, real eps_new, vector[dim] m_new) = leapfrog(q, p, eps, steps, m);
+        propose(q_new, 0.5 * dot_product(p, m .* p) - 0.5 * dot_product(p_new, m .* p_new));
+    }
+}
